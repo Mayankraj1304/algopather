@@ -1,0 +1,21 @@
+.parent-container
+{
+    width: 100%;
+}
+
+.header-container
+{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 58% 42%;
+}
+
+.app-container
+{
+
+    width: 100%;
+    display: grid;
+    padding: 2%;
+    grid-template-columns: 40% 60%;
+    
+}

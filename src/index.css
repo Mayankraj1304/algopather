@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 100%;
+  width: 100%;
+  background: radial-gradient(circle at 30% 30%, rgba(0, 200, 255, 0.15), transparent 60%), radial-gradient(circle at 70% 70%, rgba(255, 0, 150, 0.15), transparent 60%), #0b0c1d;
+  background-blend-mode: screen;
+  display: grid;
+  grid-template-rows: 30% 70%;
+}
+
+#root {
+  height: 100%;
+}/*# sourceMappingURL=index.css.map */

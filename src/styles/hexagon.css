@@ -1,0 +1,27 @@
+.hex {
+  fill: transparent;
+  stroke: #ff55d7;
+  stroke-width: 2;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hex.start {
+  fill: #00ff9c;
+}
+
+.hex.end {
+  fill: #ff4d4d;
+}
+
+.hex.wall {
+  fill: #444;
+}
+
+.hex.path {
+  fill: #ffd700;
+}
+
+.hex:hover {
+  stroke: white;
+}/*# sourceMappingURL=hexagon.css.map */

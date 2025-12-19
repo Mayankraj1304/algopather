@@ -1,0 +1,33 @@
+.header-title{
+    font-size: 3rem;
+    width: max-content;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(248, 255, 157);
+    font-weight: 800;
+    text-decoration: underline;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-dropdown {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.algo-dropdown {
+  padding: 3% 10%;
+  border-radius: 6px;
+  background: transparent;
+  color: #ff55d7;
+  border: 1px solid #ff55d7;
+  font-size: 1rem;
+  font-weight: 400;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  cursor: pointer;
+}
+
+.algo-dropdown:focus {
+  outline:#000000;
+  box-shadow: 0 0 6px #ff55d7;
+}

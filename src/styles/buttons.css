@@ -1,0 +1,41 @@
+.button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20%;
+}
+
+/* Base button style */
+.btn {
+  width: 180px;
+  padding: 5%;
+  border: 2px solid darkgray;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* Gradient colors (MATCHING IMAGE EXACTLY) */
+.play {
+  background: linear-gradient(90deg, #0078ff, #00eaff);
+  color: #00111a;
+}
+
+.pause {
+  background: linear-gradient(90deg, #1d1f71, #4b37bd);
+  color: #d6d7ff;
+}
+
+.reset {
+  background: linear-gradient(90deg, #65003c, #ff007a);
+}
+
+.random {
+  background: linear-gradient(90deg, #8a0068, #ff2dac);
+}/*# sourceMappingURL=buttons.css.map */
